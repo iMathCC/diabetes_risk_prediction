@@ -75,6 +75,7 @@ O cálculo usou 200 linhas do teste final. Ele mostra o que pesa na resposta do 
 - Os dados são de 2015 e dos Estados Unidos. O resultado pode não valer para outros anos ou países.
 - Não há análise por grupo, como sexo, idade ou renda. O modelo pode errar mais em alguns deles.
 - Não há intervalo de confiança, então diferenças pequenas entre modelos podem ser acaso.
+- O modelo destacado foi escolhido pelo F1 do próprio teste final, e não da validação. Isso pode favorecer um pouco o resultado dele.
 
 ## Como executar
 
